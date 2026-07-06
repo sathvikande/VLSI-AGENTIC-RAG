@@ -1,0 +1,1 @@
+module sync_counter_fixed (input logic clk); endmodule

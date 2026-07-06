@@ -1,0 +1,12 @@
+module sync_counter (
+    input  logic       clk,
+    input  logic       rst_n,
+    input  logic       en,
+    output logic [7:0] count
+);
+    // INTENTIONAL ERROR: Removed the rst_n condition
+    // This will cause the simulation to fail because the counter won't initialize to 0
+    always_ff @(posedge clk) begin
+        count <= count + 1'b1; 
+    end
+endmodule
